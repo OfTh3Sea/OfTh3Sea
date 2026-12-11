@@ -1,49 +1,28 @@
 # Hi, I'm Merissa 👋
 
-I'm an astrologer and creative builder in Kansas City. Astrology is my main love right now: I give natal chart readings and hand-paint charts as @0fth3st4r5, and I've been studying the sky since 2022. I also build very personal apps and websites for people, and my background is AI response evaluation and AI fluency coaching (multiturn voice-model evaluation work with Babel / Invisible Technologies), with 11 AI certifications across Anthropic, OpenAI, and Microsoft.
+I'm a builder in Kansas City. I design and direct very personal apps and websites, made around one person's life: their chart, their kids, their feelings, their favorite things. Astrology is my specialty, and it runs through most of what I make.
 
-Before all of that: ten years as a preschool teacher, then ten years as a full-time mom. Explaining big things in small words is kind of my whole thing, and it runs through everything I make.
+## Flagship builds
 
-This GitHub is where my creative hobbies live side by side: astrology, paintings, and the apps I build.
+- **Tidefall** — a tarot app around my own 78-card merfolk deck, every card colored by ocean depth. [Try it free](https://muse.ai/s/tidefall-xzxt74xexextxvxirxj/L6Gg4lVBXAKFaIhRRTzGWdjLxvSQro2fp0dDG41RkHs)
+- **Playground Cosmos** — astrology explained like you're five, free and tappable. [Play it](https://ofth3sea.github.io/PlaygroundCosmos/playground-cosmos-app.html)
+- **Rowan's Sky** — an astrology guide built for my 10-year-old: tappable chart wheel, Tonight's Moon, real space facts.
+- **Marlie's Sky** — astrology play for my 4-year-old: her Big Three as characters, every button speaks, moon puzzle, feelings moons.
+
+## Playable apps
+
+Twelve apps on this profile run right in your browser. Feelings education for every age, weather and space built with my kids, a stress barometer, a conversation helper, and a game about spotting AI content. Click any repo and hit the website link.
+
+## Astrology
+
+Natal chart readings, hand-painted charts, and daily sky content at [@0fth3st4r5](https://www.instagram.com/0fth3st4r5/). The [0fth3st4r5-astrology](https://github.com/OfTh3Sea/0fth3st4r5-astrology) repo holds the paintings, the carousel sets, and writing samples.
 
 ## Work with me
-- **Astrology** — natal chart readings and hand-painted charts via @0fth3st4r5. Big Three reading is free on my website; focused readings $10, full deep readings $20, custom painted charts from $50. My paintings live in the Gallery on my astrology website.
-- **Personalized apps & websites** — I build the right app or website for you: very personal apps & websites for common people, built around your life. Free consultations — find me at @0fth3sea on Instagram or on Fiverr (ofth3sea). Websites: a simple personal site fits the Mini or Signature package; a full working website — with its own tool, booking, or card payments — is Fully Custom, from $300, quoted after a free consultation.
-- **AI fluency coaching** — I make AI make sense, for real life and small business. My stance on AI: it's a tool, not a threat — what matters is whether the humans using it understand it.
 
-## Recent builds
-
-- **Tidefall** — A fully custom 78-card ocean-themed tarot deck and mobile-first tarot app. Original gouache-and-watercolor artwork (teal, seafoam, navy and indigo with gold accents), daily and multi-card readings with Gentle Current / Deep Churn modes, and a searchable card gallery. Designed and built 2026. Created by @0fTh3St4r5.
-- **Chart Atlas** — An interactive astrology atlas that maps one natal chart across 12 traditions — Western tropical and sidereal, Vedic/Jyotish, Chinese BaZi, Hellenistic, Draconic, Mayan Tzolk'in and more — with plain-English walkthroughs for each system, plus numerology. Built 2026.
-- **Psychic Gym** — A private practice app for intuition training: structured exercises and drills for developing pattern recognition and gut-instinct skills, designed and built 2026.
-- **Family Meal Planner** — A family meal-planning app: save and organize meals, build weekly plans, auto-generate deduplicated grocery lists, and a dinner spinner for decision fatigue nights. Rebuilt and expanded 2026.
-
-## What I've built
-
-**Astrology**
-- PlaygroundCosmos — astrology education, explained like you're five (I also run @0fth3st4r5, where I publish astrology education and give natal chart readings — studying astrology since 2022)
-
-**Emotional wellness & communication**
-- EmotionWheelAllAges — emotional education and tracking for the general public
-- FeelingsFriendsAges1-5 — emotional education for ages 1–5
-- FeelingsExplorerAges5-10 — emotional education for ages 5–10
-- TeenCheckInAges11-17 — emotional check-in space for ages 11–17
-- BurnoutBarometer — a tool to measure stress
-- ConversationHelper — communication education for all ages
-- HumanOrAI — education on detecting human vs AI-generated content
-
-**Weather & space (built with my kids)**
-- StormRunner, TornadoHQ, WeatherHQ
-
-**Learning & play**
-- PreschoolReadiness — interactive preschool prep
-- PollyPocket — creative process project
+- **Personal apps and websites** — Mini $100, Signature $200, Fully Custom from $300. Free consultations for everyone.
+- **Astrology readings** — Big Three free on my website, deeper readings from $10.
+- **AI fluency coaching** — 11 AI certifications, plain-words teaching.
 
 ## Find me
 
-Astrology website: my free Big Three calculator, readings, and painting Gallery — linked from linktr.ee/M3riss4
-LinkedIn: linkedin.com/in/merissafisher • Upwork: upwork.com/freelancers/~0144578b5bc2f39026 • Everything else: linktr.ee/M3riss4
-Fiverr: https://www.fiverr.com/ofth3sea
-Mercor: AI response evaluation profile (employer marketplace)
-
-Open to flexible remote AI evaluation / training / literacy work, 8–15 hours a week.
+[Linktree](https://linktr.ee/M3riss4) · [LinkedIn](https://www.linkedin.com/in/merissafisher) · [Fiverr](https://www.fiverr.com/ofth3sea) · [Instagram](https://www.instagram.com/ofth3sea)
